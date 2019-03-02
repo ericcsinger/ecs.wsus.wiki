@@ -15,7 +15,7 @@ This is the name of the WSUS database you're querying.
 ## Credential:
 If you want to connect using SQL auth, use "Get-Credential" to store your SQL auth username and password in a PS object
 
-#Examples:
+# Examples:
 This example connect to the database server named, asi-sql-01
 
 ```Powershell
