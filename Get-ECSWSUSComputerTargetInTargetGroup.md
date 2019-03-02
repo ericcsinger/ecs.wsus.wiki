@@ -10,6 +10,7 @@ This is the naming pattern of the groups you're querying.
 This is used to determine if you want to get computers that are inderect or direct members of a given group.
 
 1 = direct member
+
 0 = indirect member.
 
 Example of a direct member would be ".\Production\SQL\app1", would only show computer groups that are located in the app1 group.
