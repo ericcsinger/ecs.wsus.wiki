@@ -16,12 +16,6 @@ This is an example gets any computer with wks in the name
 Get-ECSWSUSComputerTarget -ComputerTarget "*wks*"
 ```
 
-This example uses an array of objects
-
-```Powershell
-Get-ECSWSUSComputerTarget -ComputerTarget @("*wks*","*pc-*") 
-```
-
 This example gets a list of computer names with wks or pc- in the name.
 
 ```Powershell
